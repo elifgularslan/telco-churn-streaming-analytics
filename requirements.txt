@@ -1,0 +1,6 @@
+pyspark>=4.0.0
+kafka-python-ng>=2.2.3
+streamlit>=1.40.0
+pandas>=2.2.3
+numpy>=2.1.0
+pyarrow>=18.0.0
